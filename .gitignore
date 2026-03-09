@@ -12,6 +12,9 @@ build/
 # Jupyter
 .ipynb_checkpoints/
 
+# Data folders
+data/
+
 # Data files
 *.csv
 *.parquet
